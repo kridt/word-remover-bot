@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: captain-clean-chat-bot
+    runtime: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python mod_bot.py"
+    envVars:
+      - key: BOT_TOKEN
+        sync: false # Sæt værdien i Render-dashboardet (ikke her i filen)
